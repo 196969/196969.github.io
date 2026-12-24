@@ -6,6 +6,8 @@ Host-root robots policy for this GitHub account.
 
 One file: `robots.txt`, served at `https://196969.github.io/robots.txt`.
 
+It also holds `command-center/`, the sample content file the Dash Command Center reads.
+
 Crawlers read robots.txt **only at the host root**. A `robots.txt` committed
 inside a project repository is served at
 `https://196969.github.io/<repo>/robots.txt`, which no crawler reads — it is
