@@ -1,5 +1,43 @@
 {
 "meta": {"sample":true},
+"goals": [
+  {"id":"G01","type":"Priority","goal":"Sign three new retainer clients","measure":"Clients signed","owner":"Owner","unit":"number","better":"Higher","target":3,"actual":1,"start":"2026-12-01","due":"2027-03-31","note":"First agreement signed"},
+  {"id":"G02","type":"Priority","goal":"Collect cash faster than we bill","measure":"Cash collected","owner":"DashRite","unit":"$","better":"Higher","target":90000,"actual":14000,"start":"2026-12-01","due":"2027-03-31","note":"Late invoices are the drag"},
+  {"id":"G03","type":"Priority","goal":"Bring every app into one rollup","measure":"Apps connected","owner":"DashRite","unit":"number","better":"Higher","target":8,"actual":3,"start":"2026-12-01","due":"2027-03-31","note":"Books and pipeline first"},
+  {"id":"G04","type":"Priority","goal":"Write down how the work gets done","measure":"Procedures signed off","owner":"Leadership team","unit":"number","better":"Higher","target":40,"actual":2,"start":"2026-12-01","due":"2027-03-31","note":"Needs one owner a week"},
+  {"id":"G05","type":"Priority","goal":"Give more owners a free evaluation","measure":"Evaluations delivered","owner":"Owner","unit":"number","better":"Higher","target":24,"actual":5,"start":"2026-12-01","due":"2027-03-31","note":"Two booked for January"},
+  {"id":"W01","type":"Weekly number","goal":"New conversations","measure":"Booked this week","owner":"Owner","unit":"number","better":"Higher","target":10,"actual":8,"start":"2026-12-14","due":"2026-12-18","note":"Holiday week ahead"},
+  {"id":"W02","type":"Weekly number","goal":"Proposals","measure":"Sent this week","owner":"Owner","unit":"number","better":"Higher","target":4,"actual":4,"start":"2026-12-14","due":"2026-12-18","note":""},
+  {"id":"W03","type":"Weekly number","goal":"Win rate","measure":"Won out of decided","owner":"Owner","unit":"%","better":"Higher","target":30,"actual":34,"start":"2026-12-14","due":"2026-12-18","note":""},
+  {"id":"W04","type":"Weekly number","goal":"Weighted pipeline","measure":"Value times chance","owner":"DashRite","unit":"$","better":"Higher","target":60000,"actual":52500,"start":"2026-12-14","due":"2026-12-18","note":"One deal moved to February"},
+  {"id":"W05","type":"Weekly number","goal":"Cash in","measure":"Collected this week","owner":"DashRite","unit":"$","better":"Higher","target":5500,"actual":3390,"start":"2026-12-14","due":"2026-12-18","note":"Two clients promised January 4"},
+  {"id":"W06","type":"Weekly number","goal":"Days to collect","measure":"Average, invoice to cash","owner":"DashRite","unit":"days","better":"Lower","target":35,"actual":41,"start":"2026-12-14","due":"2026-12-18","note":""},
+  {"id":"W07","type":"Weekly number","goal":"On-time delivery","measure":"Work delivered by its date","owner":"Leadership team","unit":"%","better":"Higher","target":95,"actual":92,"start":"2026-12-14","due":"2026-12-18","note":""},
+  {"id":"W08","type":"Weekly number","goal":"Billable time","measure":"Share of hours billed","owner":"Leadership team","unit":"%","better":"Higher","target":70,"actual":64,"start":"2026-12-14","due":"2026-12-18","note":""},
+  {"id":"W09","type":"Weekly number","goal":"Quality issues","measure":"Open at week end","owner":"Leadership team","unit":"number","better":"Lower","target":3,"actual":2,"start":"2026-12-14","due":"2026-12-18","note":""},
+  {"id":"W10","type":"Weekly number","goal":"Client replies","measure":"Answered within one day","owner":"DashRite","unit":"%","better":"Higher","target":95,"actual":97,"start":"2026-12-14","due":"2026-12-18","note":""}
+],
+"decisions": [
+  {"id":"D01","decision":"Do we raise retainer prices for new clients in 2027?","area":"Pricing","owner":"Owner","date":"2026-12-10","status":"Waiting","choice":"","why":"","review":"2027-01-15","result":""},
+  {"id":"D02","decision":"Which state do we register in for sales tax first?","area":"Tax","owner":"Owner","date":"2026-12-12","status":"Waiting","choice":"","why":"","review":"2027-01-08","result":""},
+  {"id":"D03","decision":"Do we form an advisory board?","area":"Board","owner":"Owner","date":"2026-12-15","status":"Waiting","choice":"","why":"","review":"2027-01-23","result":""},
+  {"id":"D04","decision":"Set targets for the company first, then for each app","area":"Targets","owner":"Owner","date":"2026-12-05","status":"Made","choice":"Company targets first","why":"One number everyone knows beats eight that few do","review":"2027-02-19","result":""},
+  {"id":"D05","decision":"Give each priority exactly one owner","area":"Priorities","owner":"Leadership team","date":"2026-11-20","status":"Made","choice":"One owner, named","why":"Shared jobs were the ones that slipped","review":"2026-12-21","result":""},
+  {"id":"D06","decision":"Replace the weekly status email with this page","area":"Reporting","owner":"DashRite","date":"2026-11-02","status":"Made","choice":"Page only","why":"The email was out of date by the time it was read","review":"2027-01-15","result":""},
+  {"id":"D07","decision":"Send payment reminders at 7, 30 and 45 days","area":"Cash","owner":"DashRite","date":"2026-10-05","status":"Reviewed","choice":"Three reminders","why":"A set schedule takes the awkwardness out of asking","review":"2026-12-04","result":"Kept. Reminders now go out on time"}
+],
+"risks": [
+  {"id":"R01","risk":"Too much depends on one person","area":"People","likelihood":4,"impact":5,"owner":"Owner","response":"Name a second for each key job and write the procedure","review":"2027-01-09","status":"Open"},
+  {"id":"R02","risk":"Late invoices squeeze cash","area":"Cash","likelihood":4,"impact":4,"owner":"DashRite","response":"Call every client over 60 days, then hold new work","review":"2026-12-21","status":"Open"},
+  {"id":"R03","risk":"One client becomes too large a share of income","area":"Sales","likelihood":3,"impact":5,"owner":"Owner","response":"Cap any one client at 30% of income","review":"2027-01-15","status":"Open"},
+  {"id":"R04","risk":"Sales tax is due in a state we have not registered in","area":"Tax","likelihood":3,"impact":4,"owner":"DashRite","response":"CPA to rule on each state before the first filing","review":"2027-01-20","status":"Open"},
+  {"id":"R05","risk":"The work grows but the price does not","area":"Delivery","likelihood":4,"impact":3,"owner":"Leadership team","response":"Written change request before extra work starts","review":"2027-01-15","status":"Open"},
+  {"id":"R06","risk":"Client information is exposed","area":"Security","likelihood":2,"impact":5,"owner":"DashRite","response":"Private storage, few keys, a review each quarter","review":"2027-01-29","status":"Watching"},
+  {"id":"R07","risk":"Figures differ between apps","area":"Reporting","likelihood":3,"impact":3,"owner":"DashRite","response":"Check totals against the source each week","review":"2027-01-12","status":"Watching"},
+  {"id":"R08","risk":"A key person leaves","area":"People","likelihood":2,"impact":4,"owner":"Leadership team","response":"Quarterly check-in and a short bench","review":"2027-02-05","status":"Watching"},
+  {"id":"R09","risk":"A software outage stops work for a day","area":"Operations","likelihood":3,"impact":2,"owner":"DashRite","response":"Weekly backup and a desktop copy of this page","review":"2027-02-12","status":"Watching"},
+  {"id":"R10","risk":"Insurance does not match the work we do","area":"Legal","likelihood":2,"impact":4,"owner":"Owner","response":"Broker review before the next agreement is signed","review":"2027-01-22","status":"Open"}
+],
 "actions": [
   {"id":"A01","type":"To-do","title":"Connect every active standalone to the company rollup","area":"Setup","priority":"P1","owner":"DashRite","due":"2026-12-11","status":"In progress","playbook":"PB-ROLL","next_step":"List active standalones and load each one’s records"},
   {"id":"A02","type":"To-do","title":"Set the five Q1 2027 company priorities","area":"Priorities","priority":"P1","owner":"Owner","due":"2026-12-15","status":"Not started","playbook":"PB-PRI","next_step":"Draft priorities from the year-end review"},
@@ -161,8 +199,9 @@
   {"state":"FL","period":"Q4 2026 to date","taxable_sales":1400,"tax_collected":0},
   {"state":"IL","period":"Q4 2026 to date","taxable_sales":2600,"tax_collected":0},
   {"state":"TX","period":"Q4 2026 to date","taxable_sales":4300,"tax_collected":0},
-  {"state":"GA","period":"Q4 2026 to date","taxable_sales":300,"tax_collected":15.0},
-  {"state":"NC","period":"Q4 2026 to date","taxable_sales":3300,"tax_collected":165.0},
-  {"state":"AZ","period":"Q4 2026 to date","taxable_sales":400,"tax_collected":24.0}
-]
+  {"state":"GA","period":"Q4 2026 to date","taxable_sales":300,"tax_collected":15},
+  {"state":"NC","period":"Q4 2026 to date","taxable_sales":3300,"tax_collected":165},
+  {"state":"AZ","period":"Q4 2026 to date","taxable_sales":400,"tax_collected":24}
+],
+"progress": {"steps":[],"close":{},"rates":{}}
 }
