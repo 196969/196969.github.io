@@ -1,7 +1,7 @@
 {
 "meta": {"sample":true},
 "actions": [
-  {"id":"A01","type":"To-do","title":"Connect every active standalone to the company rollup","area":"Setup","priority":"P1","owner":"DashRite","due":"2026-12-11","status":"In progress","playbook":"PB-ROLL","next_step":"List active standalones and load each one’s records"},
+  {"id":"A01","type":"To-do","title":"Live update test","area":"Setup","priority":"P1","owner":"DashRite","due":"2026-12-11","status":"In progress","playbook":"PB-ROLL","next_step":"List active standalones and load each one’s records"},
   {"id":"A02","type":"To-do","title":"Set the five Q1 2027 company priorities","area":"Priorities","priority":"P1","owner":"Owner","due":"2026-12-15","status":"Not started","playbook":"PB-PRI","next_step":"Draft priorities from the year-end review"},
   {"id":"A03","type":"Open question","title":"Confirm the monthly revenue and cash targets for Q1","area":"Targets","priority":"P1","owner":"Owner","due":"2026-12-12","status":"Open","playbook":"PB-PRI","next_step":"Owner states the targets to load"},
   {"id":"A04","type":"Follow-up","title":"Assign one owner to each Q1 priority","area":"Priorities","priority":"P2","owner":"Leadership team","due":"2026-12-18","status":"Waiting","playbook":"PB-PRI","next_step":"Leadership team confirms owners"},
