@@ -1,5 +1,5 @@
 {
-"meta": {"sample":true},
+"meta": {"sample":true,"name":"Dash Command","cycle_target":"Owner report issued by business day 5"},
 "goals": [
   {"id":"G01","type":"Priority","goal":"Sign three new retainer clients","measure":"Clients signed","owner":"Owner","unit":"number","better":"Higher","target":3,"actual":1,"start":"2026-12-01","due":"2027-03-31","note":"First agreement signed"},
   {"id":"G02","type":"Priority","goal":"Collect cash faster than we bill","measure":"Cash collected","owner":"DashRite","unit":"$","better":"Higher","target":90000,"actual":14000,"start":"2026-12-01","due":"2027-03-31","note":"Late invoices are the drag"},
